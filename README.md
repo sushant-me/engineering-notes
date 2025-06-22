@@ -15,6 +15,10 @@ Entries: 1
 
 Runnable extractions of the examples: [snippets/](snippets/).
 
+## Reference
+
+- [checks/](checks/) - how to confirm each note's behaviour yourself
+
 ## Tools
 
 - [gh_contrib_audit.py](tools/gh_contrib_audit.py) - list the days a GitHub contribution calendar has no contributions for.
