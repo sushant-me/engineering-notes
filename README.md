@@ -18,6 +18,7 @@ Runnable extractions of the examples: [snippets/](snippets/).
 ## Reference
 
 - [checks/](checks/) - how to confirm each note's behaviour yourself
+- [cheatsheets/](cheatsheets/) - the invocation, flags and gotchas, on one page
 
 ## Tools
 
