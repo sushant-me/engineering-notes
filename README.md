@@ -170,6 +170,9 @@ Runnable extractions of the examples: [snippets/](snippets/).
 
 ## Reference
 
+- [refs/](refs/) - the man pages, RFCs and docs each note rests on
+- [tests/](tests/) - a runnable assertion for the behaviour each note describes
+
 - [checks/](checks/) - how to confirm each note's behaviour yourself
 - [cheatsheets/](cheatsheets/) - the invocation, flags and gotchas, on one page
 - [pitfalls/](pitfalls/) - the ways each of these bites, and the symptom
