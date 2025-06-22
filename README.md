@@ -11,6 +11,10 @@ Entries: 1
 
 - [2025-06-22 - Race conditions on single-use operations](logs/2025-06-22.md)
 
+## Snippets
+
+Runnable extractions of the examples: [snippets/](snippets/).
+
 ## Tools
 
 - [gh_contrib_audit.py](tools/gh_contrib_audit.py) - list the days a GitHub contribution calendar has no contributions for.
