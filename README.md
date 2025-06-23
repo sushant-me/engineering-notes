@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 1
+Entries: 2
 
 ## Index
 
+- [2025-06-23 - File upload validation: extension, magic bytes and storage path](logs/2025-06-23.md)
 - [2025-06-22 - Race conditions on single-use operations](logs/2025-06-22.md)
 
 ## Snippets
