@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 3
+Entries: 4
 
 ## Index
 
+- [2025-06-29 - Attack trees: decomposing an attacker's goal](logs/2025-06-29.md)
 - [2025-06-26 - Subdomain takeover via dangling CNAME records](logs/2025-06-26.md)
 - [2025-06-23 - File upload validation: extension, magic bytes and storage path](logs/2025-06-23.md)
 - [2025-06-22 - Race conditions on single-use operations](logs/2025-06-22.md)
