@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 5
+Entries: 6
 
 ## Index
 
+- [2025-07-03 - Dependency confusion: internal names on public registries](logs/2025-07-03.md)
 - [2025-07-02 - Finding secrets in git history](logs/2025-07-02.md)
 - [2025-06-29 - Attack trees: decomposing an attacker's goal](logs/2025-06-29.md)
 - [2025-06-26 - Subdomain takeover via dangling CNAME records](logs/2025-06-26.md)
