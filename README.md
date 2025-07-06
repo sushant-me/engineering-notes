@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 7
+Entries: 8
 
 ## Index
 
+- [2025-07-06 - The lockfile is the real dependency set](logs/2025-07-06.md)
 - [2025-07-04 - Typosquatting: edit distance as a supply-chain signal](logs/2025-07-04.md)
 - [2025-07-03 - Dependency confusion: internal names on public registries](logs/2025-07-03.md)
 - [2025-07-02 - Finding secrets in git history](logs/2025-07-02.md)
