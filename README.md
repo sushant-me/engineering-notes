@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 9
+Entries: 10
 
 ## Index
 
+- [2025-07-08 - Keyless signing with Sigstore cosign](logs/2025-07-08.md)
 - [2025-07-07 - SBOM formats: CycloneDX versus SPDX](logs/2025-07-07.md)
 - [2025-07-06 - The lockfile is the real dependency set](logs/2025-07-06.md)
 - [2025-07-04 - Typosquatting: edit distance as a supply-chain signal](logs/2025-07-04.md)
