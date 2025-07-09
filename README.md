@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 10
+Entries: 11
 
 ## Index
 
+- [2025-07-09 - SAST and DAST see different bugs](logs/2025-07-09.md)
 - [2025-07-08 - Keyless signing with Sigstore cosign](logs/2025-07-08.md)
 - [2025-07-07 - SBOM formats: CycloneDX versus SPDX](logs/2025-07-07.md)
 - [2025-07-06 - The lockfile is the real dependency set](logs/2025-07-06.md)
