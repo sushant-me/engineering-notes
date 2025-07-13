@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 14
+Entries: 15
 
 ## Index
 
+- [2025-07-13 - Why .env files end up inside container images](logs/2025-07-13.md)
 - [2025-07-12 - Dynamic database credentials with Vault](logs/2025-07-12.md)
 - [2025-07-11 - Minimizing a crashing input with afl-tmin](logs/2025-07-11.md)
 - [2025-07-10 - Coverage-guided fuzzing: what the coverage map means](logs/2025-07-10.md)
