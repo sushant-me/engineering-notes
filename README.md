@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 16
+Entries: 17
 
 ## Index
 
+- [2025-07-15 - Rotating a leaked secret: revoke, replace, then verify](logs/2025-07-15.md)
 - [2025-07-14 - Secure code review starts at the authorization checks](logs/2025-07-14.md)
 - [2025-07-13 - Why .env files end up inside container images](logs/2025-07-13.md)
 - [2025-07-12 - Dynamic database credentials with Vault](logs/2025-07-12.md)
