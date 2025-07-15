@@ -35,6 +35,7 @@ Runnable extractions of the examples: [snippets/](snippets/).
 
 - [checks/](checks/) - how to confirm each note's behaviour yourself
 - [cheatsheets/](cheatsheets/) - the invocation, flags and gotchas, on one page
+- [pitfalls/](pitfalls/) - the ways each of these bites, and the symptom
 
 ## Tools
 
