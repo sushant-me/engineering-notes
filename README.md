@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 18
+Entries: 19
 
 ## Index
 
+- [2025-07-17 - auditd file watches: the -w rule and its limits](logs/2025-07-17.md)
 - [2025-07-16 - Sysmon Event ID 1: reading a process-creation record](logs/2025-07-16.md)
 - [2025-07-15 - Rotating a leaked secret: revoke, replace, then verify](logs/2025-07-15.md)
 - [2025-07-14 - Secure code review starts at the authorization checks](logs/2025-07-14.md)
