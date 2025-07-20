@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 21
+Entries: 22
 
 ## Index
 
+- [2025-07-20 - Splunk: stats versus tstats on indexed fields](logs/2025-07-20.md)
 - [2025-07-19 - journalctl field filters instead of grep](logs/2025-07-19.md)
 - [2025-07-18 - wtmp and btmp: login records that survive log rotation](logs/2025-07-18.md)
 - [2025-07-17 - auditd file watches: the -w rule and its limits](logs/2025-07-17.md)
