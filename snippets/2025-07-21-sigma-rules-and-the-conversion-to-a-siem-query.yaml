@@ -1,0 +1,13 @@
+# Sigma rules and the conversion to a SIEM query (2025-07-21)
+
+# sigma convert -t splunk -p splunk_windows certutil_download.yml
+title: Certutil URL cache download
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\certutil.exe'
+    CommandLine|contains: 'urlcache'
+  condition: selection
+level: medium
