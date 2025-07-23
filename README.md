@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 24
+Entries: 25
 
 ## Index
 
+- [2025-07-23 - Timestomping: comparing $STANDARD_INFORMATION and $FILE_NAME](logs/2025-07-23.md)
 - [2025-07-22 - Prefetch: execution evidence and what it cannot prove](logs/2025-07-22.md)
 - [2025-07-21 - Sigma rules and the conversion to a SIEM query](logs/2025-07-21.md)
 - [2025-07-20 - Splunk: stats versus tstats on indexed fields](logs/2025-07-20.md)
