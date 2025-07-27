@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 27
+Entries: 28
 
 ## Index
 
+- [2025-07-27 - Volatility 3 malfind: pages that should not be executable](logs/2025-07-27.md)
 - [2025-07-25 - Volatility 3: pslist versus psscan for hidden processes](logs/2025-07-25.md)
 - [2025-07-24 - Shimcache versus Amcache: which one shows execution](logs/2025-07-24.md)
 - [2025-07-23 - Timestomping: comparing $STANDARD_INFORMATION and $FILE_NAME](logs/2025-07-23.md)
