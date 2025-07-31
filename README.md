@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 31
+Entries: 32
 
 ## Index
 
+- [2025-07-31 - Finding port scans by flow failure ratios](logs/2025-07-31.md)
 - [2025-07-30 - Suricata EVE JSON: linking alerts to flows](logs/2025-07-30.md)
 - [2025-07-29 - tshark: reassembling a single TCP stream](logs/2025-07-29.md)
 - [2025-07-28 - Zeek conn.log: one row per connection and the uid](logs/2025-07-28.md)
