@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 35
+Entries: 36
 
 ## Index
 
+- [2025-08-05 - systemd drop-in files as a persistence location](logs/2025-08-05.md)
 - [2025-08-04 - Spotting AS-REP roasting in a packet capture](logs/2025-08-04.md)
 - [2025-08-03 - DNS tunneling: entropy and label length in query logs](logs/2025-08-03.md)
 - [2025-08-01 - JA3: fingerprinting a TLS client from its ClientHello](logs/2025-08-01.md)
