@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 37
+Entries: 38
 
 ## Index
 
+- [2025-08-07 - /etc/ld.so.preload and the LD_PRELOAD hook](logs/2025-08-07.md)
 - [2025-08-06 - A running process whose binary is deleted](logs/2025-08-06.md)
 - [2025-08-05 - systemd drop-in files as a persistence location](logs/2025-08-05.md)
 - [2025-08-04 - Spotting AS-REP roasting in a packet capture](logs/2025-08-04.md)
