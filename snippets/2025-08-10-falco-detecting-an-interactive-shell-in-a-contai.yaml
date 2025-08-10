@@ -1,0 +1,7 @@
+# Falco: detecting an interactive shell in a container (2025-08-10)
+
+- rule: Shell spawned in container
+  desc: interactive shell inside a container
+  condition: container.id != host and spawned_process and proc.name in (bash, sh, dash)
+  output: "shell in container (user=%user.name cmd=%proc.cmdline container=%container.id)"
+  priority: NOTICE
