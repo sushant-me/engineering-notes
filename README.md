@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 41
+Entries: 42
 
 ## Index
 
+- [2025-08-11 - Docker runtime flags that narrow the attack surface](logs/2025-08-11.md)
 - [2025-08-10 - Falco: detecting an interactive shell in a container](logs/2025-08-10.md)
 - [2025-08-09 - AIDE: baselining file integrity on a Linux host](logs/2025-08-09.md)
 - [2025-08-08 - Hidden kernel modules: comparing /proc/modules and /sys/module](logs/2025-08-08.md)
