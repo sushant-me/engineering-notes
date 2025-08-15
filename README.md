@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 45
+Entries: 46
 
 ## Index
 
+- [2025-08-15 - Windows 4688 and Sysmon Event 1: what each records](logs/2025-08-15.md)
 - [2025-08-14 - Detecting a container that can see the host PID namespace](logs/2025-08-14.md)
 - [2025-08-13 - Auditing Kubernetes permissions with kubectl auth can-i](logs/2025-08-13.md)
 - [2025-08-12 - Kubernetes audit logs: what a pod exec looks like](logs/2025-08-12.md)
