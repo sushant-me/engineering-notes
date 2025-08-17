@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 47
+Entries: 48
 
 ## Index
 
+- [2025-08-17 - Kerberoasting: RC4 TGS requests in Event 4769](logs/2025-08-17.md)
 - [2025-08-16 - Detecting LSASS access with Sysmon Event ID 10](logs/2025-08-16.md)
 - [2025-08-15 - Windows 4688 and Sysmon Event 1: what each records](logs/2025-08-15.md)
 - [2025-08-14 - Detecting a container that can see the host PID namespace](logs/2025-08-14.md)
