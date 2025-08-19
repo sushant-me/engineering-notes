@@ -1,0 +1,4 @@
+# Scheduled task persistence: Event 4698 and the task XML (2025-08-19)
+
+wevtutil qe Security /q:"*[System[(EventID=4698 or EventID=4702)]]" /c:5 /f:text /rd:true
+schtasks /query /fo LIST /v | findstr /i /c:"Task To Run" /c:"TaskName"
