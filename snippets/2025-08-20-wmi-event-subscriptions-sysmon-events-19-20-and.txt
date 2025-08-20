@@ -1,0 +1,6 @@
+# WMI event subscriptions: Sysmon Events 19, 20 and 21 (2025-08-20)
+
+Get-WmiObject -Namespace root\subscription -Class __EventConsumer |
+  Select-Object Name, CommandLineTemplate, ScriptText
+Get-WmiObject -Namespace root\subscription -Class __FilterToConsumerBinding |
+  Select-Object Filter, Consumer
