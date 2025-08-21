@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 51
+Entries: 52
 
 ## Index
 
+- [2025-08-21 - PowerShell 4104 logging decodes -EncodedCommand](logs/2025-08-21.md)
 - [2025-08-20 - WMI event subscriptions: Sysmon Events 19, 20 and 21](logs/2025-08-20.md)
 - [2025-08-19 - Scheduled task persistence: Event 4698 and the task XML](logs/2025-08-19.md)
 - [2025-08-18 - Golden ticket detection: a TGS without a TGT](logs/2025-08-18.md)
