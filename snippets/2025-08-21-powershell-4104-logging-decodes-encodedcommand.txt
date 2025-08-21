@@ -1,0 +1,6 @@
+# PowerShell 4104 logging decodes -EncodedCommand (2025-08-21)
+
+Get-WinEvent -LogName Microsoft-Windows-PowerShell/Operational |
+  Where-Object Id -eq 4104 |
+  ForEach-Object { ([xml]$_.ToXml()).Event.EventData.Data[2].'#text' } |
+  Select-String -Pattern 'FromBase64String|DownloadString|IEX'
