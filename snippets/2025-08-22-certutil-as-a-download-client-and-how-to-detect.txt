@@ -1,0 +1,5 @@
+# certutil as a download client and how to detect it (2025-08-22)
+
+Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=1} |
+  Where-Object { $_.Message -match 'certutil' -and $_.Message -match 'urlcache|decode' } |
+  Select-Object -First 10 TimeCreated, Message
