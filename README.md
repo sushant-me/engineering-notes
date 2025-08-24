@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 54
+Entries: 55
 
 ## Index
 
+- [2025-08-24 - Triaging an unknown file: hashes, file type and imports](logs/2025-08-24.md)
 - [2025-08-23 - Defender attack surface reduction rules for Office](logs/2025-08-23.md)
 - [2025-08-22 - certutil as a download client and how to detect it](logs/2025-08-22.md)
 - [2025-08-21 - PowerShell 4104 logging decodes -EncodedCommand](logs/2025-08-21.md)
