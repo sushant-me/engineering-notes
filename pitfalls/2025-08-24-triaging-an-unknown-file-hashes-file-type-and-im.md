@@ -1,0 +1,5 @@
+1. Trusting the extension. A `.jpg` that `file` reports as a PE executable is deliberately renamed malware; checking the type first changes every later decision, and skipping it means analysing the wrong question.
+2. Hashing the wrong bytes. Copying a sample through a tool that rewrites line endings or re-encodes it produces a hash no lookup service has seen; hash the artifact in place, before any conversion.
+3. Reading strings before unpacking. A packed sample yields a few hundred bytes of compressed noise, and treating that as "no indicators" closes a case that was never opened; the signal to unpack first is a tiny import table.
+4. Executing to find out. Running the sample to answer a question static triage could answer loses the host's volatile state and tells the sample it is being analysed; detonate only in a disposable, snapshotted environment.
+5. Trusting one hash source. A single engine's "clean" verdict on a hash is a statement about the file's reputation, not its behaviour; a fresh or private sample has no reputation anywhere.
