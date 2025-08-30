@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 60
+Entries: 61
 
 ## Index
 
+- [2025-08-30 - Reading EXPLAIN ANALYZE without guessing](logs/2025-08-30.md)
 - [2025-08-29 - Hashing evidence at acquisition time](logs/2025-08-29.md)
 - [2025-08-28 - Clock skew breaks log correlation](logs/2025-08-28.md)
 - [2025-08-27 - Alert suppression needs a state change, not a threshold](logs/2025-08-27.md)
