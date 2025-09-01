@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 62
+Entries: 63
 
 ## Index
 
+- [2025-09-01 - Planner statistics: what ANALYZE actually collects](logs/2025-09-01.md)
 - [2025-08-31 - Partial indexes for a hot subset](logs/2025-08-31.md)
 - [2025-08-30 - Reading EXPLAIN ANALYZE without guessing](logs/2025-08-30.md)
 - [2025-08-29 - Hashing evidence at acquisition time](logs/2025-08-29.md)
