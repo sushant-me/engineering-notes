@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 66
+Entries: 67
 
 ## Index
 
+- [2025-09-05 - Normalization, and when to break it deliberately](logs/2025-09-05.md)
 - [2025-09-04 - Transaction isolation: read committed versus repeatable read](logs/2025-09-04.md)
 - [2025-09-03 - Covering indexes and index-only scans](logs/2025-09-03.md)
 - [2025-09-02 - The N+1 query problem and how an ORM hides it](logs/2025-09-02.md)
