@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 70
+Entries: 71
 
 ## Index
 
+- [2025-09-09 - PgBouncer transaction pooling and what it breaks](logs/2025-09-09.md)
 - [2025-09-08 - Deadlocks and consistent lock ordering](logs/2025-09-08.md)
 - [2025-09-07 - Composite index column order is not arbitrary](logs/2025-09-07.md)
 - [2025-09-06 - Finding the expensive queries with pg_stat_statements](logs/2025-09-06.md)
