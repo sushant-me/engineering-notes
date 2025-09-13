@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 72
+Entries: 73
 
 ## Index
 
+- [2025-09-13 - Foreign keys do not index the referencing column](logs/2025-09-13.md)
 - [2025-09-12 - UUID versus bigint primary keys and index locality](logs/2025-09-12.md)
 - [2025-09-09 - PgBouncer transaction pooling and what it breaks](logs/2025-09-09.md)
 - [2025-09-08 - Deadlocks and consistent lock ordering](logs/2025-09-08.md)
