@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 75
+Entries: 76
 
 ## Index
 
+- [2025-09-16 - Dead tuples, autovacuum and table bloat](logs/2025-09-16.md)
 - [2025-09-15 - Extended statistics for correlated columns](logs/2025-09-15.md)
 - [2025-09-14 - Range partitioning and partition pruning](logs/2025-09-14.md)
 - [2025-09-13 - Foreign keys do not index the referencing column](logs/2025-09-13.md)
