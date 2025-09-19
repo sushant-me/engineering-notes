@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 77
+Entries: 78
 
 ## Index
 
+- [2025-09-19 - .dockerignore and the cost of the build context](logs/2025-09-19.md)
 - [2025-09-18 - Docker layer caching depends on instruction order](logs/2025-09-18.md)
 - [2025-09-16 - Dead tuples, autovacuum and table bloat](logs/2025-09-16.md)
 - [2025-09-15 - Extended statistics for correlated columns](logs/2025-09-15.md)
