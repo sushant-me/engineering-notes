@@ -1,0 +1,9 @@
+# .dockerignore and the cost of the build context (2025-09-19)
+
+.git
+.venv
+__pycache__
+*.pyc
+node_modules
+dist
+.env
