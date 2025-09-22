@@ -1,0 +1,8 @@
+# Kubernetes requests, limits and QoS classes (2025-09-22)
+
+resources:
+  requests:
+    cpu: "500m"
+    memory: "256Mi"
+  limits:
+    memory: "256Mi"   # Burstable: no CPU cap, weaker eviction rank
