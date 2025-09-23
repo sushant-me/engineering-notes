@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 81
+Entries: 82
 
 ## Index
 
+- [2025-09-23 - Liveness, readiness and startup probes do different jobs](logs/2025-09-23.md)
 - [2025-09-22 - Kubernetes requests, limits and QoS classes](logs/2025-09-22.md)
 - [2025-09-21 - Base images: slim, alpine and the musl trap](logs/2025-09-21.md)
 - [2025-09-20 - Build cache mounts for package managers](logs/2025-09-20.md)
