@@ -1,0 +1,10 @@
+# Liveness, readiness and startup probes do different jobs (2025-09-23)
+
+startupProbe:
+  httpGet: { path: /healthz, port: 8080 }
+  failureThreshold: 30
+  periodSeconds: 10          # up to 5 minutes to start
+readinessProbe:
+  httpGet: { path: /ready, port: 8080 }
+livenessProbe:
+  httpGet: { path: /livez, port: 8080 }
