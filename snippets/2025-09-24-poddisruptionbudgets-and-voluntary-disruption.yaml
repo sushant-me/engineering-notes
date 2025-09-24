@@ -1,0 +1,11 @@
+# PodDisruptionBudgets and voluntary disruption (2025-09-24)
+
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: api-pdb
+spec:
+  maxUnavailable: 1
+  selector:
+    matchLabels:
+      app: api
