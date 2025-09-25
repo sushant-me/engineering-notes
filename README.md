@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 83
+Entries: 84
 
 ## Index
 
+- [2025-09-25 - Autoscaling on queue depth instead of CPU](logs/2025-09-25.md)
 - [2025-09-24 - PodDisruptionBudgets and voluntary disruption](logs/2025-09-24.md)
 - [2025-09-23 - Liveness, readiness and startup probes do different jobs](logs/2025-09-23.md)
 - [2025-09-22 - Kubernetes requests, limits and QoS classes](logs/2025-09-22.md)
