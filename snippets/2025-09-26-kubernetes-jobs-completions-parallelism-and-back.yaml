@@ -1,0 +1,12 @@
+# Kubernetes Jobs: completions, parallelism and backoffLimit (2025-09-26)
+
+apiVersion: batch/v1
+kind: Job
+spec:
+  completions: 10
+  parallelism: 3
+  backoffLimit: 4
+  activeDeadlineSeconds: 3600
+  template:
+    spec:
+      restartPolicy: OnFailure
