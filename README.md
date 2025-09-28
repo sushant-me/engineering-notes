@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 86
+Entries: 87
 
 ## Index
 
+- [2025-09-28 - Rolling updates: maxSurge and maxUnavailable](logs/2025-09-28.md)
 - [2025-09-27 - ConfigMap and Secret changes do not restart pods](logs/2025-09-27.md)
 - [2025-09-26 - Kubernetes Jobs: completions, parallelism and backoffLimit](logs/2025-09-26.md)
 - [2025-09-25 - Autoscaling on queue depth instead of CPU](logs/2025-09-25.md)
