@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 88
+Entries: 89
 
 ## Index
 
+- [2025-09-30 - count versus for_each in Terraform](logs/2025-09-30.md)
 - [2025-09-29 - Detecting infrastructure drift without changing it](logs/2025-09-29.md)
 - [2025-09-28 - Rolling updates: maxSurge and maxUnavailable](logs/2025-09-28.md)
 - [2025-09-27 - ConfigMap and Secret changes do not restart pods](logs/2025-09-27.md)
