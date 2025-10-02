@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 90
+Entries: 91
 
 ## Index
 
+- [2025-10-02 - Lifecycle meta-arguments that change the blast radius](logs/2025-10-02.md)
 - [2025-10-01 - Locking provider and module versions](logs/2025-10-01.md)
 - [2025-09-30 - count versus for_each in Terraform](logs/2025-09-30.md)
 - [2025-09-29 - Detecting infrastructure drift without changing it](logs/2025-09-29.md)
