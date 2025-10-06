@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 94
+Entries: 95
 
 ## Index
 
+- [2025-10-06 - Build once, then promote the same artifact](logs/2025-10-06.md)
 - [2025-10-05 - Blue/green versus canary releases](logs/2025-10-05.md)
 - [2025-10-04 - Cancelling superseded CI runs](logs/2025-10-04.md)
 - [2025-10-03 - CI dependency caches keyed on the lockfile hash](logs/2025-10-03.md)
