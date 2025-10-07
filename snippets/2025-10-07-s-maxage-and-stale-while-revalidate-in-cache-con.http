@@ -1,0 +1,4 @@
+# s-maxage and stale-while-revalidate in Cache-Control (2025-10-07)
+
+Cache-Control: public, max-age=60, s-maxage=600, stale-while-revalidate=30
+Vary: Accept-Encoding
