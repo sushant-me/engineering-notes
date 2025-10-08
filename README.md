@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 96
+Entries: 97
 
 ## Index
 
+- [2025-10-08 - Cache keys, Vary, and serving the wrong variant](logs/2025-10-08.md)
 - [2025-10-07 - s-maxage and stale-while-revalidate in Cache-Control](logs/2025-10-07.md)
 - [2025-10-06 - Build once, then promote the same artifact](logs/2025-10-06.md)
 - [2025-10-05 - Blue/green versus canary releases](logs/2025-10-05.md)
