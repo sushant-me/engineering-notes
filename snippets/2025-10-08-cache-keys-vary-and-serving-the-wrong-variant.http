@@ -1,0 +1,4 @@
+# Cache keys, Vary, and serving the wrong variant (2025-10-08)
+
+Vary: Accept-Encoding, Accept-Language
+Cache-Control: public, max-age=300
