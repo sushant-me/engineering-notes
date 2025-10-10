@@ -1,0 +1,5 @@
+# Dead letter queues and poison messages (2025-10-10)
+
+{
+  "RedrivePolicy": "{\"deadLetterTargetArn\":\"arn:aws:sqs:eu-west-1:123456789012:orders-dlq\",\"maxReceiveCount\":\"5\"}"
+}
