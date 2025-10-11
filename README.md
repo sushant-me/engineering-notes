@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 99
+Entries: 100
 
 ## Index
 
+- [2025-10-11 - Backpressure: bounded queues and load shedding](logs/2025-10-11.md)
 - [2025-10-10 - Dead letter queues and poison messages](logs/2025-10-10.md)
 - [2025-10-09 - At-least-once delivery and idempotent consumers](logs/2025-10-09.md)
 - [2025-10-08 - Cache keys, Vary, and serving the wrong variant](logs/2025-10-08.md)
