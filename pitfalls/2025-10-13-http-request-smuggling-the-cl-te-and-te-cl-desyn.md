@@ -1,0 +1,5 @@
+1. Probing over a fresh connection each time. The smuggled prefix only affects the *next* request on the same socket, so a client that reconnects per request observes nothing. Symptom: every probe returns a perfectly normal response.
+2. Trusting the `Content-Length` you sent. Proxies commonly recompute it, and some normalise `Transfer-Encoding` away entirely, so the front-end's view is not the back-end's. Symptom: the same probe desyncs one stack and is a clean no-op against another.
+3. Reading a rejection as "no bug". A `400` means that layer rejects double framing; the HTTP/2 front-end translates the same request and may still desync on the downgrade. Symptom: clean HTTP/1.1 results and a hang on the h2 path.
+4. Ignoring the timing dimension. Desyncs that need concurrency look like an intermittent `502`. Symptom: rare and non-reproducible 5xx on a connection-reusing client, with nothing in the application logs.
+5. Fixing it in the application instead of at the edge. Normalising in one handler leaves the parser disagreement in place for every other route and vhost. Symptom: the finding reappears behind a different hostname after the "fix" ships.
