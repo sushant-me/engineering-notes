@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 102
+Entries: 103
 
 ## Index
 
+- [2025-10-14 - Linux capabilities as a narrower replacement for setuid-root](logs/2025-10-14.md)
 - [2025-10-13 - HTTP request smuggling: the CL.TE and TE.CL desync](logs/2025-10-13.md)
 - [2025-10-12 - Git commit dates: author vs committer, and how the contribution graph reads them](logs/2025-10-12.md)
 - [2025-10-11 - Backpressure: bounded queues and load shedding](logs/2025-10-11.md)
