@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 104
+Entries: 105
 
 ## Index
 
+- [2025-10-16 - What a TLS client actually verifies in a certificate chain](logs/2025-10-16.md)
 - [2025-10-15 - Structured concurrency with asyncio.TaskGroup](logs/2025-10-15.md)
 - [2025-10-14 - Linux capabilities as a narrower replacement for setuid-root](logs/2025-10-14.md)
 - [2025-10-13 - HTTP request smuggling: the CL.TE and TE.CL desync](logs/2025-10-13.md)
