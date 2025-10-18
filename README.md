@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 106
+Entries: 107
 
 ## Index
 
+- [2025-10-18 - ReDoS: catastrophic backtracking in regular expressions](logs/2025-10-18.md)
 - [2025-10-17 - Docker multi-stage builds and digest pinning](logs/2025-10-17.md)
 - [2025-10-16 - What a TLS client actually verifies in a certificate chain](logs/2025-10-16.md)
 - [2025-10-15 - Structured concurrency with asyncio.TaskGroup](logs/2025-10-15.md)
