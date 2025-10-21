@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 109
+Entries: 110
 
 ## Index
 
+- [2025-10-21 - JWT algorithm confusion: RS256 verified as HS256](logs/2025-10-21.md)
 - [2025-10-20 - SSH tunnels: -L, -R and -D](logs/2025-10-20.md)
 - [2025-10-19 - SQLite WAL mode: many readers, one writer](logs/2025-10-19.md)
 - [2025-10-18 - ReDoS: catastrophic backtracking in regular expressions](logs/2025-10-18.md)
