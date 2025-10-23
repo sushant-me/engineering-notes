@@ -1,0 +1,13 @@
+# YAML anchors, aliases and merge keys (2025-10-23)
+
+defaults: &defaults
+  retries: 3
+  timeout: 30
+
+service_a:
+  <<: *defaults
+  timeout: 60        # overrides, retries still 3
+
+service_b:
+  <<: *defaults
+  retries: 5
