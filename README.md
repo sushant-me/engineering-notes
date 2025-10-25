@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 113
+Entries: 114
 
 ## Index
 
+- [2025-10-25 - Bash strict mode without the footguns](logs/2025-10-25.md)
 - [2025-10-24 - Hardening a systemd unit](logs/2025-10-24.md)
 - [2025-10-23 - YAML anchors, aliases and merge keys](logs/2025-10-23.md)
 - [2025-10-22 - Go context: cancellation, deadlines and the rules that matter](logs/2025-10-22.md)
