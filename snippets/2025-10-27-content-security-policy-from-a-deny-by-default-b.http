@@ -1,0 +1,12 @@
+# Content-Security-Policy from a deny-by-default baseline (2025-10-27)
+
+Content-Security-Policy:
+  default-src 'none';
+  script-src 'nonce-<random>' 'strict-dynamic';
+  style-src 'self';
+  img-src 'self' data:;
+  connect-src 'self';
+  base-uri 'none';
+  form-action 'self';
+  frame-ancestors 'none';
+  report-uri /csp-report
