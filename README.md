@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 115
+Entries: 116
 
 ## Index
 
+- [2025-10-27 - Content-Security-Policy from a deny-by-default baseline](logs/2025-10-27.md)
 - [2025-10-26 - bpftrace one-liners for live kernel tracing](logs/2025-10-26.md)
 - [2025-10-25 - Bash strict mode without the footguns](logs/2025-10-25.md)
 - [2025-10-24 - Hardening a systemd unit](logs/2025-10-24.md)
