@@ -1,0 +1,12 @@
+# Writing custom Semgrep rules that survive review (2025-10-29)
+
+rules:
+  - id: python-subprocess-shell-true
+    languages: [python]
+    severity: ERROR
+    message: >-
+      subprocess with shell=True executes a shell; pass a list of arguments
+      instead, or use shlex.quote on every interpolated value.
+    patterns:
+      - pattern: subprocess.$F(..., shell=True, ...)
+      - pattern-not: subprocess.$F("...", shell=True, ...)
