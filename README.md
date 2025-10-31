@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 119
+Entries: 120
 
 ## Index
 
+- [2025-10-31 - Prototype pollution in JavaScript](logs/2025-10-31.md)
 - [2025-10-30 - Fuzzing Python with Atheris](logs/2025-10-30.md)
 - [2025-10-29 - Writing custom Semgrep rules that survive review](logs/2025-10-29.md)
 - [2025-10-28 - Rate limiting: token bucket vs sliding window](logs/2025-10-28.md)
