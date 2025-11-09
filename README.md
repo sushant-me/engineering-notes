@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 121
+Entries: 122
 
 ## Index
 
+- [2025-11-09 - CORS misconfiguration and credentialed cross-origin reads](logs/2025-11-09.md)
 - [2025-11-03 - S3 bucket policy pitfalls](logs/2025-11-03.md)
 - [2025-10-31 - Prototype pollution in JavaScript](logs/2025-10-31.md)
 - [2025-10-30 - Fuzzing Python with Atheris](logs/2025-10-30.md)
