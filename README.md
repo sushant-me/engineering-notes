@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 122
+Entries: 123
 
 ## Index
 
+- [2025-11-14 - Prompt injection: direct versus indirect](logs/2025-11-14.md)
 - [2025-11-09 - CORS misconfiguration and credentialed cross-origin reads](logs/2025-11-09.md)
 - [2025-11-03 - S3 bucket policy pitfalls](logs/2025-11-03.md)
 - [2025-10-31 - Prototype pollution in JavaScript](logs/2025-10-31.md)
