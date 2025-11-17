@@ -1,0 +1,13 @@
+# GraphQL hardening: introspection, depth and cost (2025-11-17)
+
+# request cost estimate before execution
+query {
+  viewer {            # depth 1
+    posts(first: 100) {   # depth 2, multi: 100
+      comments(first: 100) {  # depth 3, multi: 100
+        author { name }       # depth 4
+      }
+    }
+  }
+}
+# cost ~= 1 * 100 * 100 -> reject above a budget of e.g. 1000
