@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 129
+Entries: 130
 
 ## Index
 
+- [2025-11-22 - Ghidra scripting for repetitive reversing](logs/2025-11-22.md)
 - [2025-11-21 - Kubernetes securityContext hardening](logs/2025-11-21.md)
 - [2025-11-20 - OpenTelemetry: spans, attributes and context propagation](logs/2025-11-20.md)
 - [2025-11-19 - Terraform state is a secret store](logs/2025-11-19.md)
