@@ -1,0 +1,8 @@
+# Padding oracle intuition without the math (2025-11-24)
+
+C[i-1]        C[i]
+   |             |
+   +---> D_k ----+--> P[i] = D_k(C[i]) XOR C[i-1]
+
+# flipping bit j of C[i-1] flips bit j of P[i] -> choose padding 0x01..0x0N
+# a "valid padding" signal is one byte of plaintext recovery per ~128 queries
