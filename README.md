@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 132
+Entries: 133
 
 ## Index
 
+- [2025-12-02 - Taint analysis: sources, sinks and honest sanitizers](logs/2025-12-02.md)
 - [2025-11-24 - Padding oracle intuition without the math](logs/2025-11-24.md)
 - [2025-11-23 - Hash length extension: why H(secret || message) is broken](logs/2025-11-23.md)
 - [2025-11-22 - Ghidra scripting for repetitive reversing](logs/2025-11-22.md)
