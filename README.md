@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 135
+Entries: 136
 
 ## Index
 
+- [2025-12-07 - DNS rebinding is a TOCTOU on name resolution](logs/2025-12-07.md)
 - [2025-12-06 - Linux namespaces: what a container really is](logs/2025-12-06.md)
 - [2025-12-03 - Docker seccomp profiles](logs/2025-12-03.md)
 - [2025-12-02 - Taint analysis: sources, sinks and honest sanitizers](logs/2025-12-02.md)
