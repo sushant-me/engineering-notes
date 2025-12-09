@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 137
+Entries: 138
 
 ## Index
 
+- [2025-12-09 - SAML signature wrapping (XSW)](logs/2025-12-09.md)
 - [2025-12-08 - OAuth PKCE in two minutes](logs/2025-12-08.md)
 - [2025-12-07 - DNS rebinding is a TOCTOU on name resolution](logs/2025-12-07.md)
 - [2025-12-06 - Linux namespaces: what a container really is](logs/2025-12-06.md)
