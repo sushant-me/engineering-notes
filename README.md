@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 138
+Entries: 139
 
 ## Index
 
+- [2025-12-10 - Detecting ARP spoofing on a flat network](logs/2025-12-10.md)
 - [2025-12-09 - SAML signature wrapping (XSW)](logs/2025-12-09.md)
 - [2025-12-08 - OAuth PKCE in two minutes](logs/2025-12-08.md)
 - [2025-12-07 - DNS rebinding is a TOCTOU on name resolution](logs/2025-12-07.md)
