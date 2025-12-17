@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 141
+Entries: 142
 
 ## Index
 
+- [2025-12-17 - Windows event IDs worth memorizing](logs/2025-12-17.md)
 - [2025-12-16 - Finding C2 with jitter analysis](logs/2025-12-16.md)
 - [2025-12-15 - Writing YARA rules that do not flood you](logs/2025-12-15.md)
 - [2025-12-10 - Detecting ARP spoofing on a flat network](logs/2025-12-10.md)
