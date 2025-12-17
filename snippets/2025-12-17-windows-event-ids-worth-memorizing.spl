@@ -1,0 +1,9 @@
+# Windows event IDs worth memorizing (2025-12-17)
+
+# who created processes with an office parent? (4688 / Sysmon 1)
+Index=wineventlog EventCode=4688
+  ParentProcessName IN ("*\WINWORD.EXE", "*\EXCEL.EXE")
+  NewProcessName IN ("*\powershell.exe", "*\cmd.exe", "*\mshta.exe")
+
+# new services in the last 24h
+Index=wineventlog EventCode=7045 | stats values(ServiceName) by ComputerName
