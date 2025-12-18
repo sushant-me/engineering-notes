@@ -1,0 +1,7 @@
+# Browser storage: cookies vs localStorage vs IndexedDB (2025-12-18)
+
+Set-Cookie: session=...; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=3600
+Set-Cookie: __Host-session=...; HttpOnly; Secure; SameSite=Strict; Path=/
+
+// never store tokens in localStorage if an XSS would be catastrophic
+localStorage.setItem('access_token', token)   // readable by any injected script
