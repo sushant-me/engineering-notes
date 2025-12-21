@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 144
+Entries: 145
 
 ## Index
 
+- [2025-12-21 - Reading Rust as a security engineer](logs/2025-12-21.md)
 - [2025-12-19 - HTTP/2 Rapid Reset and stream-cancellation abuse](logs/2025-12-19.md)
 - [2025-12-18 - Browser storage: cookies vs localStorage vs IndexedDB](logs/2025-12-18.md)
 - [2025-12-17 - Windows event IDs worth memorizing](logs/2025-12-17.md)
