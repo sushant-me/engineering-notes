@@ -5,7 +5,7 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 154
+Entries: 155
 
 ## Index
 
@@ -17,6 +17,7 @@ Entries: 154
 - [2026-02-19 - API pagination: offset versus cursor](logs/2026-02-19.md)
 - [2026-02-17 - CI/CD secret hygiene](logs/2026-02-17.md)
 - [2026-01-09 - Redis persistence and exposure](logs/2026-01-09.md)
+- [2026-01-06 - A tool-name allowlist bounds names, not capability](logs/2026-01-06.md)
 - [2025-12-25 - Ansible idempotence: reruns must converge](logs/2025-12-25.md)
 - [2025-12-21 - Reading Rust as a security engineer](logs/2025-12-21.md)
 - [2025-12-19 - HTTP/2 Rapid Reset and stream-cancellation abuse](logs/2025-12-19.md)
