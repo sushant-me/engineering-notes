@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 146
+Entries: 147
 
 ## Index
 
+- [2026-01-09 - Redis persistence and exposure](logs/2026-01-09.md)
 - [2025-12-25 - Ansible idempotence: reruns must converge](logs/2025-12-25.md)
 - [2025-12-21 - Reading Rust as a security engineer](logs/2025-12-21.md)
 - [2025-12-19 - HTTP/2 Rapid Reset and stream-cancellation abuse](logs/2025-12-19.md)
