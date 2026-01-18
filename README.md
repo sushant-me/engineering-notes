@@ -180,6 +180,10 @@ Runnable extractions of the examples: [snippets/](snippets/).
 - [pitfalls/](pitfalls/) - the ways each of these bites, and the symptom
 - [projects/](projects/) - small tools built out of the same topics
 
+## Cards
+
+- [cards/](cards/) - one-line reference cards for the topic of a day
+
 ## Tools
 
 - [gh_contrib_audit.py](tools/gh_contrib_audit.py) - list the days a GitHub contribution calendar has no contributions for.
