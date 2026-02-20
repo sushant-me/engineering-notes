@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 149
+Entries: 150
 
 ## Index
 
+- [2026-02-20 - Property-based testing with Hypothesis](logs/2026-02-20.md)
 - [2026-02-19 - API pagination: offset versus cursor](logs/2026-02-19.md)
 - [2026-02-17 - CI/CD secret hygiene](logs/2026-02-17.md)
 - [2026-01-09 - Redis persistence and exposure](logs/2026-01-09.md)
