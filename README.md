@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 151
+Entries: 152
 
 ## Index
 
+- [2026-02-22 - Log redaction: filter at the source](logs/2026-02-22.md)
 - [2026-02-21 - STRIDE threat modeling](logs/2026-02-21.md)
 - [2026-02-20 - Property-based testing with Hypothesis](logs/2026-02-20.md)
 - [2026-02-19 - API pagination: offset versus cursor](logs/2026-02-19.md)
