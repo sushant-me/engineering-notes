@@ -5,10 +5,11 @@ around them - written up as I work through them. Each entry is a
 short, self-contained note, plus the runnable example, the command
 that confirms it, and the failure modes worth remembering.
 
-Entries: 153
+Entries: 154
 
 ## Index
 
+- [2026-02-25 - Incident response timeline reconstruction](logs/2026-02-25.md)
 - [2026-02-23 - TOCTOU: check-then-use races](logs/2026-02-23.md)
 - [2026-02-22 - Log redaction: filter at the source](logs/2026-02-22.md)
 - [2026-02-21 - STRIDE threat modeling](logs/2026-02-21.md)
